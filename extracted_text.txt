@@ -1,0 +1,387 @@
+
+
+
+
+
+INSTITUCIÓN EDUCATIVA:
+COLEGIO INTERNACIONAL CEBI
+TEMA DE INVESTIGACIÓN:
+ANÁLISIS DEL IMPACTO DE LA FALTA DE SUEÑO EN EL RENDIMIENTO INTEGRAL DE LOS DEPORTISTAS DE LA SELECCIÓN SUPERIOR DEL COLEGIO INTERNACIONAL CEBI
+NOMBRE DEL ESTUDIANTE:
+JOSÉ ALFREDO RODRÍGUEZ ZÚÑIGA
+TÍTULO DE OBTENCIÓN:
+BACHILLER EN CIENCIAS
+AÑO LECTIVO 2025-2026
+Ambato, Ecuador
+
+INDICE
+
+INTRODUCCIÓN3
+ANTECEDENTES5
+Estudios previos sobre sueño y rendimiento deportivo5
+Delimitación del problema7
+JUSTIFICACIÓN DEL ESTUDIO DE CASO8
+Pertinencia científica y académica8
+Relevancia para el rendimiento académico y físico9
+Pertinencia institucional10
+Pertinencia social y preventiva10
+OBJETIVO12
+Objetivo General12
+Objetivos Específicos12
+MARCO CONCEPTUAL13
+La falta de sueño afecta el rendimiento en atletas.14
+Sueño y rendimiento deportivo15
+Efectos de la extensión del sueño16
+Efectos de las siestas16
+MARCO METODOLÓGICO17
+Enfoque de la Investigación17
+Alcance de la Investigación18
+Técnicas e Instrumentos de Recolección de Información19
+ANALISIS DE RESULTADOS29
+CONCLUSIÓN34
+RECOMENDACIONES36
+Bibliografía38
+ANEXO40
+
+
+RESUMEN
+El presente estudio de caso analiza el impacto de la privación del sueño en el rendimiento integral —físico, cognitivo y académico— de los deportistas de la selección superior del Colegio Internacional CEBI de Ambato, Ecuador, durante el año lectivo 2025-2026. La investigación adopta un enfoque cuantitativo-descriptivo con apoyo documental. La muestra estuvo conformada por 28 estudiantes-deportistas de bachillerato, de entre 14 y 18 años, que participan regularmente en disciplinas como fútbol, atletismo y básquetbol. El instrumento de recolección fue un cuestionario de diez ítems aplicado mediante Google Forms durante tres días consecutivos. Los resultados revelan que el 86 % de los encuestados no alcanza las horas de sueño mínimas recomendadas. El 82 % experimenta fatiga recurrente durante los entrenamientos, el 82 % reconoce deterioro en su concentración y el 64 % reporta haber sufrido lesiones que atribuye al cansancio acumulado. El uso de dispositivos electrónicos antes de dormir afecta al 86 % de la muestra. Los hallazgos son coherentes con la literatura científica especializada y evidencian una brecha entre el conocimiento declarado sobre la importancia del sueño y los hábitos reales de descanso. Se concluye que el déficit de sueño constituye un problema crónico, multicausal y de consecuencias demostrables, que requiere intervención institucional mediante programas formales de higiene del sueño.
+Palabras clave: privación del sueño, rendimiento deportivo, deportistas adolescentes, higiene del sueño, rendimiento académico, fatiga, Colegio CEBI.
+
+
+
+ABSTRACT
+This case study analyzes the impact of sleep deprivation on the overall performance —physical, cognitive, and academic— of student-athletes belonging to the varsity team of Colegio Internacional CEBI in Ambato, Ecuador, during the 2025-2026 school year. The research adopts a quantitative-descriptive approach supported by documentary review. The sample consisted of 28 secondary-level student-athletes, aged 14 to 18, who regularly participate in soccer, athletics, and basketball. Data were collected through a ten-item questionnaire administered via Google Forms over three consecutive days. Results indicate that 86% of respondents do not meet the minimum recommended sleep hours. Additionally, 82% reported recurring fatigue during training, 82% acknowledged impaired concentration, and 64% reported injuries attributed to accumulated fatigue. The use of electronic devices before bedtime was identified as the primary external factor compromising sleep quality, affecting 86% of the sample. Findings align with specialized scientific literature and reveal a gap between declared awareness of sleep importance and actual sleep habits. The study concludes that sleep deficit is a chronic, multicausal problem with demonstrable consequences, requiring institutional intervention through formal sleep hygiene programs.
+Keywords: sleep deprivation, athletic performance, adolescent athletes, sleep hygiene, academic performance, fatigue, CEBI School.
+INTRODUCCIÓN
+El sueño constituye uno de los pilares fundamentales de la salud humana y del rendimiento físico e intelectual. En el contexto deportivo, su relevancia se amplifica considerablemente, dado que durante las fases profundas del descanso nocturno se producen los procesos biológicos esenciales para la recuperación muscular, la regulación hormonal y la consolidación de los aprendizajes motores adquiridos en el entrenamiento (Tintorer Silva y Toledo Vidal, 2024). A nivel mundial, se estima que cerca del 45 % de la población experimenta algún tipo de trastorno del sueño, mientras que en deportistas adolescentes esta prevalencia puede oscilar entre el 30 % y el 59 %, agravada por la presión competitiva, los horarios exigentes y el uso creciente de dispositivos tecnológicos en horas nocturnas (Rivera Cisneros et al., 2024; Sierra et al., 2002).
+En el caso particular de los estudiantes-deportistas de nivel bachillerato, la problemática adquiere una dimensión dual: estos jóvenes se ven sometidos de manera simultánea a las exigencias académicas propias de su etapa formativa y a las demandas físicas derivadas de la práctica deportiva competitiva. Esta superposición de responsabilidades comprime de forma significativa el tiempo disponible para el descanso nocturno, situando a esta población en un escenario de riesgo frente a la privación crónica del sueño. La evidencia científica señala que dormir por debajo de las 7 a 9 horas recomendadas para adolescentes —y de las 9 a 10 horas sugeridas para deportistas— deteriora capacidades físicas fundamentales como la velocidad, la fuerza y la resistencia, al tiempo que compromete funciones cognitivas críticas como la atención sostenida, la memoria de trabajo y la toma de decisiones (Kong et al., 2025; Simpson et al., 2017).
+El Colegio Internacional CEBI, ubicado en la ciudad de Ambato, Ecuador, constituye un entorno educativo que promueve activamente la práctica deportiva dentro de su modelo formativo. Sus estudiantes-deportistas, con edades comprendidas entre los 14 y 18 años, combinan jornadas escolares matutinas con sesiones de entrenamiento vespertinas o nocturnas. No se disponía hasta la fecha de un diagnóstico formal sobre los hábitos de sueño de esta población ni sobre las consecuencias que su eventual déficit podría estar generando en el rendimiento integral de los atletas. Esta ausencia de datos locales justifica la pertinencia científica, institucional y preventiva del presente estudio de caso.
+El presente trabajo tiene como propósito central analizar el impacto de la privación del sueño en el rendimiento físico, cognitivo y académico de los deportistas de la selección superior del Colegio Internacional CEBI durante el año lectivo 2025-2026, adoptando un enfoque cuantitativo-descriptivo con apoyo documental. Los resultados permiten identificar patrones de sueño, causas del déficit de descanso y sus efectos observables, para finalmente proponer recomendaciones concretas dirigidas a estudiantes, docentes, entrenadores y autoridades institucionales.
+ANTECEDENTES
+Estudios previos sobre sueño y rendimiento deportivo
+El sueño es un proceso fisiológico fundamental para la recuperación física y mental de cualquier deportista. Las investigaciones científicas desarrolladas en los últimos años han demostrado de manera consistente que las alteraciones en los patrones de sueño generan consecuencias directas sobre el rendimiento atlético. La prevalencia de trastornos del sueño en deportistas oscila entre el 30 % y el 50 %, asociada a situaciones de alta competencia, entrenamiento intenso, viajes frecuentes y horarios irregulares de actividad física.
+En deportistas adolescentes la situación es aún más delicada, dado que a las exigencias propias de su etapa de desarrollo se suman las demandas de la carga deportiva. Un estudio realizado en México con futbolistas de categorías sub-17 y mayores de 18 años reveló una prevalencia de alteraciones del sueño del 59 %, siendo las causas más frecuentes la presión del entrenador y las demandas del entrenamiento; el 90 % de los jugadores no recibió apoyo profesional para atender estos trastornos (Rivera Cisneros et al., 2024). Las consecuencias documentadas incluyen disminución de la atención y concentración, retardo en la toma de decisiones, alteraciones en la memoria de corto plazo, fatiga muscular temprana, incoordinación y mayor riesgo de lesión deportiva.
+Definición del estudio de caso
+El presente caso de estudio aborda la privación del sueño en los 28 estudiantes-deportistas de la selección superior del Colegio Internacional CEBI de Ambato —nivel bachillerato— y sus consecuencias sobre el rendimiento físico, cognitivo y académico. El sueño es una función fisiológica vital que en la población deportiva cobra mayor relevancia, pues interviene en la regulación hormonal, la recuperación muscular, el metabolismo y la retención de información (Tintorer Silva y Toledo Vidal, 2024). La muestra está distribuida en fútbol (14 estudiantes, 50 %), atletismo (9 estudiantes, 32 %) y básquetbol (5 estudiantes, 18 %); el 68 % son hombres y el 32 % mujeres; edades entre 14 y 18 años (media: 16,2 años).
+Delimitación del problema
+El problema central es la insuficiencia en la cantidad y calidad del sueño de los deportistas del CEBI, como consecuencia de la superposición de sus responsabilidades académicas y deportivas. Rivera Cisneros et al. (2024) reportaron que atletas de instituciones similares en América Latina duermen en promedio 7,4 horas diarias, y que el 53 % manifiesta somnolencia diurna pese a evaluar su sueño como bueno, lo que evidencia que los propios deportistas frecuentemente no reconocen el déficit que padecen. En el CEBI, los estudiantes deportistas asisten a clases con niveles insuficientes de descanso, entrenan bajo condiciones de fatiga acumulada y, en muchos casos, no reciben orientación profesional sobre higiene del sueño. El presente estudio se circunscribe al nivel de bachillerato del CEBI durante el año lectivo 2025-2026.
+JUSTIFICACIÓN DEL ESTUDIO DE CASO
+Pertinencia científica y académica
+La relación entre el sueño y el rendimiento deportivo es un campo de investigación de creciente relevancia a nivel mundial. En el contexto ecuatoriano, y particularmente en instituciones de bachillerato como el CEBI, esta temática ha sido escasamente abordada. La evidencia científica disponible respalda que una adecuada calidad del sueño es esencial para la salud y el rendimiento, influyendo en la regulación hormonal, el metabolismo y la consolidación de la memoria. Ignorar esta variable en el CEBI implica desatender un elemento clave en el desarrollo integral de los estudiantes deportistas.
+Relevancia para el rendimiento académico y físico
+La privación del sueño ejerce un impacto dual: afecta simultáneamente el desempeño en el aula y el rendimiento en la cancha. Un sueño inadecuado deteriora la velocidad, la resistencia, la fuerza, la atención y la función ejecutiva, y puede provocar sobreentrenamiento. Los estudiantes con hábitos de sueño inadecuados presentan peor rendimiento académico, mayor dificultad de aprendizaje y menor motivación escolar. Además, existe una mayor probabilidad de lesión por alteraciones propioceptivas y neuromusculares (Taylor et al., 2022).
+Pertinencia institucional
+El CEBI, al promover activamente el deporte, tiene la responsabilidad de velar por el bienestar integral de sus estudiantes-deportistas. La mayoría de los atletas no son conscientes del impacto del déficit de sueño, lo que implica que el problema puede estar ocurriendo de forma silenciosa. Contar con un diagnóstico institucional específico permitirá tomar decisiones fundamentadas en evidencia real.
+Pertinencia social y preventiva
+El sueño insuficiente es un factor de riesgo para el desarrollo de enfermedades crónicas como diabetes, enfermedades cardiovasculares y trastornos del estado de ánimo. Intervenir oportunamente en los hábitos de sueño de los adolescentes deportistas no solo mejora su rendimiento actual, sino que establece las bases para una vida adulta más saludable. El CEBI se configura como un entorno idóneo para la implementación de estrategias preventivas.
+OBJETIVOS
+Objetivo General
+Analizar el impacto de la privación del sueño en el rendimiento físico, cognitivo y académico de los deportistas de la selección superior del Colegio Internacional CEBI de Ambato, durante el año lectivo 2025-2026, con el fin de proponer recomendaciones institucionales que mejoren los hábitos de descanso y el bienestar integral de los estudiantes.
+Objetivos Específicos
+Identificar los patrones de sueño de los deportistas del Colegio CEBI, determinando si las horas de descanso son suficientes para su edad y nivel de actividad física.
+Determinar las principales causas que impiden un descanso adecuado en los deportistas del CEBI, incluyendo horarios de entrenamiento, carga académica y uso de dispositivos tecnológicos.
+Describir los efectos de la falta de sueño sobre el rendimiento físico y cognitivo de los deportistas del CEBI, incluyendo fatiga, concentración, energía y desempeño académico.
+Contrastar los resultados obtenidos en el CEBI con estudios científicos previos sobre privación de sueño en deportistas adolescentes.
+Proponer recomendaciones concretas orientadas a deportistas, docentes, entrenadores y autoridades del CEBI para mejorar los hábitos de sueño y optimizar el rendimiento integral.
+MARCO CONCEPTUAL
+A nivel mundial, cerca del 45 % de las personas experimenta algún tipo de trastorno del sueño; sin embargo, solo aproximadamente un tercio busca atención médica. Una deficiente calidad del sueño suele estar asociada con la fatiga, repercutiendo negativamente en las capacidades cognitivas y motoras (Sierra et al., 2002). La calidad del sueño constituye un elemento clave en los deportistas: un descanso adecuado favorece la adaptación a las exigencias físicas y mentales del entrenamiento, mientras que la falta de sueño reparador puede traducirse en un desempeño deficiente (Simpson et al., 2017). Se recomienda que los adolescentes duerman entre 8 y 10 horas por noche, y los deportistas entre 9 y 10 horas (Vargas y Jiménez, 2021).
+El desequilibrio entre los estados de vigilia y sueño genera fatiga fisiológica y muscular, incrementando la probabilidad de lesiones y enfermedades que afectan negativamente el rendimiento deportivo (Taylor et al., 2022). La siesta breve —de 20 a 30 minutos a media tarde, durante el denominado descenso circadiano— se reconoce como una estrategia de recuperación efectiva, mejorando el rendimiento en velocidad, el estado de alerta y el desempeño cognitivo sin interferir con el sueño nocturno (Mata-Ordóñez et al., 2018).
+La falta de sueño y su impacto en el rendimiento atlético
+La falta de sueño tiene un impacto directo y significativo en el rendimiento de los atletas. Dormir menos de lo necesario afecta procesos clave como la reparación muscular, el metabolismo energético y las funciones cognitivas, traduciéndose en disminución de la resistencia, la fuerza, la velocidad y la coordinación. La privación de sueño también incrementa la percepción del esfuerzo y reduce la motivación. Estudios recientes evidencian que tanto la privación total como parcial del sueño deterioran el desempeño deportivo, siendo especialmente crítica la supresión de las fases profundas nocturnas (Kong et al., 2025). En el ámbito cognitivo, la privación de sueño impacta negativamente la atención, la memoria y la toma de decisiones, lo que resulta especialmente relevante en deportes colectivos donde la capacidad para procesar información con rapidez es determinante.
+Sueño y rendimiento deportivo
+Durante las fases profundas del sueño se produce la liberación de la hormona del crecimiento, favoreciendo la reparación muscular y la regeneración de tejidos, mientras que en la fase REM se consolidan los aprendizajes motores y las habilidades técnicas. La falta de descanso adecuado genera disminución del rendimiento, aumento de la fatiga, mayor riesgo de lesiones y alteraciones en el estado de ánimo (Altum Fit Academy, 2023).
+Tabla 1
+Problemáticas del sueño y su impacto en el rendimiento deportivo
+Problemática
+Descripción
+Impacto en el deportista
+Privación del sueño
+Reducción de horas de sueño por debajo de las 9-10 h recomendadas para deportistas adolescentes
+Disminución de fuerza muscular, velocidad, resistencia y precisión en competencia
+Fatiga fisiológica y muscular
+Desequilibrio entre estados de vigilia y sueño que genera agotamiento progresivo
+Mayor predisposición a lesiones, enfermedades y deterioro del rendimiento deportivo
+Deterioro cognitivo
+Alteración de la atención, concentración y toma de decisiones por sueño insuficiente
+Reducción de la capacidad neurocognitiva para responder ante situaciones de juego
+Alteración de la recuperación muscular
+Reducción del glucógeno muscular y deterioro del cartílago articular por mala higiene del sueño
+Afecta la recuperación entre sesiones de entrenamiento y competencia
+Alta prevalencia de trastornos del sueño
+Hasta el 59% de los atletas presenta alteraciones; escasa consulta profesional
+Ausencia de acompañamiento especializado para abordar el déficit de descanso
+Disfunción diurna
+Somnolencia y disminución del funcionamiento durante actividades del día
+Compromete el rendimiento en entrenamientos diurnos y tareas académicas
+Mala calidad subjetiva del sueño
+Percepción negativa del propio sueño asociada a fatiga, estrés y estilos de vida inadecuados
+Alteraciones en memoria, razonamiento lógico, función hormonal y presión arterial
+Nota. Elaboración propia a partir de la revisión de literatura científica sobre higiene del sueño y rendimiento deportivo.
+Efectos de la extensión del sueño
+Mah y colaboradores demostraron que extender el tiempo de sueño en jugadores de baloncesto produjo mejoras en la velocidad de sprint, la precisión de los tiros libres y el estado de ánimo general, con reducción de la fatiga, lo que sugiere que incrementar la cantidad de sueño en los atletas puede optimizar significativamente su rendimiento (Mata-Ordóñez et al., 2018).
+Efectos de las siestas
+Los deportistas con privación de sueño pueden beneficiarse de siestas breves. Waterhouse y colaboradores demostraron que, tras una siesta de 30 minutos, el desempeño en un sprint de 20 metros mejoró en comparación con la ausencia de descanso, con aumento del estado de alerta y reducción de la somnolencia. Las siestas también favorecen el desempeño en tareas cognitivas y resultan especialmente útiles en procesos de aprendizaje de habilidades, estrategias y tácticas (Mata-Ordóñez et al., 2018).
+MARCO METODOLÓGICO
+Enfoque de la Investigación
+El presente trabajo adopta un enfoque cuantitativo-descriptivo con apoyo documental. Desde la perspectiva cuantitativa, se midió el impacto de la falta de sueño en el rendimiento integral de los deportistas del CEBI, considerando variables como el desempeño físico, la capacidad cognitiva y los niveles de fatiga. El componente documental permitió contextualizar los hallazgos empíricos con base en la revisión sistemática de literatura científica actualizada. Si bien el estudio consideró inicialmente incorporar técnicas cualitativas complementarias, las condiciones de aplicación determinaron que la recolección se centrara en la encuesta estructurada, lo que garantiza coherencia metodológica entre las técnicas declaradas y los datos efectivamente recabados.
+Alcance de la Investigación
+El alcance del presente estudio es descriptivo: se busca caracterizar la situación de los deportistas del CEBI en relación con sus hábitos de sueño y sus consecuencias en el rendimiento, examinando rutinas diarias y condiciones que afectan la calidad del descanso, con el fin de identificar las variables y factores más relevantes que inciden en el desempeño físico, cognitivo y emocional de los atletas (Ramos, 2020). Finalmente, se proponen estrategias orientadas a mejorar los hábitos de sueño, adaptadas a las necesidades y exigencias deportivas del contexto institucional del CEBI.
+Población y Muestra
+La muestra final consistió en 28 estudiantes-deportistas de bachillerato del Colegio Internacional CEBI, seleccionados mediante criterios de inclusión: (a) pertenecer a la selección superior del CEBI, (b) tener entre 14 y 18 años, (c) estar matriculados en bachillerato durante el año lectivo 2025-2026, y (d) participar de manera regular y activa en alguna de las disciplinas deportivas institucionales. La distribución fue: fútbol, 14 participantes (50 %); atletismo, 9 participantes (32 %); y básquetbol, 5 participantes (18 %). En cuanto al género, el 68 % corresponde a hombres y el 32 % a mujeres (media de edad: 16,2 años).
+Técnicas e Instrumentos de Recolección de Información
+El instrumento principal fue un cuestionario estructurado de diez ítems, aplicado mediante la plataforma Google Forms durante tres días consecutivos. Cada pregunta contó con opciones de respuesta predefinidas en escala categórica u ordinal, lo que facilitó la cuantificación y el análisis estadístico descriptivo de los datos. La distribución se realizó a través de WhatsApp y correo electrónico institucional, asegurando el acceso de todos los deportistas seleccionados. Se informó a los participantes sobre el carácter anónimo y voluntario de la encuesta.
+Limitaciones del Estudio
+El presente estudio presenta las siguientes limitaciones: (a) los datos sobre horas de sueño y lesiones son de autorreporte, lo que puede generar sesgos de percepción; (b) la muestra está circunscrita a una única institución educativa de Ambato, limitando la generalización de los hallazgos; (c) no se dispone de registros médicos oficiales para validar objetivamente la relación entre lesiones y déficit de sueño; (d) el cuestionario no incluyó instrumentos de medición objetiva del sueño. Estas limitaciones deben ser abordadas en investigaciones futuras de mayor alcance.
+RESULTADOS OBTENIDOS
+Pregunta 1. ¿Cuántas horas duerme en promedio cada noche?
+Tabla 2
+Opción de respuesta
+Frecuencia (n=28)
+Menos de 5 horas
+12
+Entre 5 y 6 horas
+12
+Entre 7 y 8 horas
+3
+Más de 8 horas
+1
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 1
+Distribución de horas de sueño promedio por noche (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 86 % de los deportistas (24 estudiantes) no alcanza las horas mínimas de descanso recomendadas para su edad y nivel de actividad física. Solo 3 estudiantes (11 %) duermen entre 7 y 8 horas, y únicamente 1 (4 %) supera ese umbral. Esta distribución evidencia un déficit generalizado de sueño en la muestra.
+Pregunta 2. ¿Considera que su descanso nocturno es suficiente para rendir adecuadamente?
+Tabla 3
+Opción de respuesta
+Frecuencia (n=28)
+No
+17
+A veces
+10
+Sí
+1
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 2
+Percepción de suficiencia del descanso nocturno (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 96 % de los encuestados reconoce, en alguna medida, que su descanso no es suficiente para rendir adecuadamente. Solo un estudiante (4 %) consideró que descansa lo necesario. Este dato refuerza los resultados objetivos de la pregunta anterior.
+Pregunta 3. ¿Con qué frecuencia se siente cansado o fatigado durante los entrenamientos?
+Tabla 4
+Opción de respuesta
+Frecuencia (n=28)
+Siempre
+14
+A veces
+9
+Rara vez
+2
+Nunca
+3
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 3
+Frecuencia de fatiga percibida durante los entrenamientos (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 82 % de los deportistas experimenta fatiga de manera recurrente durante los entrenamientos (siempre o a veces), lo que constituye un indicador directo del impacto del déficit de sueño en la capacidad de entrenamiento y el rendimiento deportivo.
+Pregunta 4. ¿Ha notado que la falta de sueño afecta su rendimiento físico (resistencia, fuerza, velocidad)?
+Tabla 5
+Opción de respuesta
+Frecuencia (n=28)
+Sí
+12
+No estoy seguro/a
+12
+No
+4
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 4
+Percepción del impacto del sueño en el rendimiento físico (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 43 % reconoce que la falta de sueño afecta su rendimiento físico, mientras que otro 43 % se muestra inseguro. Este alto índice de incertidumbre evidencia una brecha en la conciencia sobre la relación entre el descanso y el desempeño deportivo.
+Pregunta 5. ¿La falta de sueño influye en su concentración durante los entrenamientos o competencias?
+Tabla 6
+Opción de respuesta
+Frecuencia (n=28)
+Sí, mucho
+14
+Sí, un poco
+9
+No influye
+5
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 5
+Percepción del impacto del sueño en la concentración (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 82 % de la muestra reconoce que la falta de sueño afecta su concentración, de manera significativa o parcial. Este hallazgo es especialmente relevante en deportes colectivos donde la capacidad atencional y la toma de decisiones rápida son determinantes del rendimiento.
+Pregunta 6. ¿Con qué frecuencia duerme menos de lo recomendado antes de una competencia?
+Tabla 7
+Opción de respuesta
+Frecuencia (n=28)
+Siempre
+12
+A veces
+9
+Rara vez
+2
+Nunca
+5
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 6
+Frecuencia de reducción del sueño antes de competencias (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 75 % de los deportistas reduce sus horas de sueño precisamente antes de competir, posiblemente por ansiedad precompetitiva. Este patrón agrava el déficit ya existente en el momento en que el descanso resulta más necesario para el rendimiento óptimo.
+Pregunta 7. ¿Ha sufrido lesiones que considere relacionadas con el cansancio o la falta de descanso?
+Tabla 8
+Opción de respuesta
+Frecuencia (n=28)
+Sí
+18
+No
+10
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 7
+Lesiones deportivas percibidas como relacionadas con el cansancio (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 64 % de los deportistas reporta haber sufrido lesiones que atribuye al cansancio o a la falta de descanso. Cabe señalar que estos datos corresponden a la percepción de los estudiantes y no a registros médicos, por lo que deben interpretarse como una posible asociación percibida que requiere verificación en estudios de mayor alcance.
+Pregunta 8. ¿Utiliza el celular, computadora o televisión antes de dormir?
+Tabla 9
+Opción de respuesta
+Frecuencia (n=28)
+A veces
+14
+Siempre
+10
+Nunca
+4
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 8
+Uso de dispositivos electrónicos antes de dormir (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 86 % de los encuestados utiliza dispositivos electrónicos antes de dormir de manera habitual o frecuente. Este hábito es coherente con la evidencia científica que señala que la exposición a luz azul inhibe la producción de melatonina y dificulta la conciliación del sueño (Tintorer Silva y Toledo Vidal, 2024).
+Pregunta 9. ¿Considera que mejorar sus hábitos de sueño aumentaría su rendimiento deportivo?
+Tabla 10
+Opción de respuesta
+Frecuencia (n=28)
+Sí
+13
+Tal vez
+12
+No
+3
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 9
+Disposición hacia la mejora de hábitos de sueño (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 89 % de los deportistas reconoce que mejorar sus hábitos de sueño podría impactar positivamente en su rendimiento. Esta alta receptividad potencial constituye un factor favorable para la implementación de programas de higiene del sueño en el CEBI.
+Pregunta 10. ¿Qué tan importante cree que es el sueño para su rendimiento como deportista?
+Tabla 11
+Opción de respuesta
+Frecuencia (n=28)
+Muy importante
+11
+Importante
+12
+Poco importante
+3
+Nada importante
+2
+Nota. Datos obtenidos de la encuesta aplicada a los 28 deportistas de la selección superior del CEBI, año lectivo 2025-2026.
+Figura 10
+Valoración de la importancia del sueño para el rendimiento deportivo (n=28)
+
+Nota. Encuesta aplicada a deportistas de la selección superior del CEBI, año lectivo 2025-2026. Elaboración propia.
+El 82 % de los deportistas califica el sueño como importante o muy importante para su rendimiento. Sin embargo, esta conciencia declarada contrasta con los patrones reales de descanso observados, evidenciando una brecha entre el conocimiento y la práctica que justifica la intervención institucional.
+ANÁLISIS DE RESULTADOS
+Patrones de sueño y déficit de descanso
+En relación con el primer objetivo específico, los datos revelan que el 86 % de los encuestados no alcanza el umbral mínimo recomendado de horas de sueño para adolescentes deportistas (Vargas y Jiménez, 2021). Esta cifra supera los niveles de privación reportados en estudios latinoamericanos similares (Rivera Cisneros et al., 2024), situando a los deportistas del CEBI en una condición de vulnerabilidad destacada. El 96 % reconoce que su descanso no es suficiente para rendir adecuadamente, lo que evidencia que los propios deportistas son conscientes del problema, aunque no disponen de las herramientas institucionales para revertirlo.
+Causas del déficit de sueño
+El uso de dispositivos tecnológicos antes de dormir fue el factor de mayor incidencia, afectando al 86 % de la muestra. Este patrón es consistente con la evidencia que señala que la exposición a luz azul interfiere con la producción de melatonina y dificulta la conciliación y el mantenimiento del sueño (Tintorer Silva y Toledo Vidal, 2024). Adicionalmente, la ansiedad precompetitiva emerge como factor agravante: el 75 % reporta dormir menos justamente antes de las competencias. La combinación de ambos factores crea un ciclo de deterioro progresivo del descanso que la institución no ha abordado formalmente.
+Efectos sobre el rendimiento físico
+El 82 % de los deportistas experimenta fatiga recurrente durante los entrenamientos. El hallazgo más relevante es que el 64 % reporta lesiones que atribuye al cansancio acumulado. Si bien estos datos son de autorreporte, son coherentes con la literatura que documenta que la privación de sueño genera fatiga fisiológica y muscular, deteriora las capacidades físicas e incrementa el riesgo de lesiones deportivas (Kong et al., 2025; Taylor et al., 2022). El 43 % reconoce que la falta de sueño afecta su velocidad, fuerza y resistencia, mientras que otro 43 % manifiesta incertidumbre, lo que justifica la necesidad de intervenciones educativas en higiene del sueño.
+Efectos sobre la concentración y el rendimiento cognitivo
+El 82 % de los deportistas reconoce algún nivel de deterioro en su concentración como consecuencia del déficit de descanso. En deportes colectivos como el fútbol o el básquetbol, estas deficiencias cognitivas se traducen directamente en errores de lectura del juego, menor precisión técnica y tiempos de reacción más lentos (Simpson et al., 2017). Aunque el cuestionario no midió directamente el rendimiento académico, la relación entre privación de sueño y deterioro escolar es sólida en la evidencia teórica consultada (Tintorer Silva y Toledo Vidal, 2024).
+Contraste con la literatura científica previa
+Mientras que Rivera Cisneros et al. (2024) reportaron una prevalencia de alteraciones del sueño del 59 % en futbolistas mexicanos, el presente estudio evidencia que el 86 % de los deportistas del CEBI no alcanza las horas mínimas recomendadas, sugiriendo una situación incluso más crítica a nivel local. De igual forma, el dato de que el 90 % de los jugadores en el estudio referenciado no recibía apoyo profesional guarda correspondencia con el CEBI, donde no se han implementado programas institucionales de higiene del sueño.
+Conciencia sobre el sueño y disposición al cambio
+El hallazgo más relevante desde la perspectiva educativa es la contradicción entre el conocimiento declarado —el 82 % reconoce la importancia del sueño— y los hábitos reales de descanso, que son ampliamente deficientes. Esta brecha es coherente con lo documentado por Rivera Cisneros et al. (2024). Sin embargo, el 89 % reconoce que mejorar sus hábitos podría incrementar su rendimiento, lo que constituye una condición favorable para la implementación de intervenciones educativas en el CEBI.
+CONCLUSIONES
+El presente estudio de caso permitió analizar de manera integral el impacto que la privación del sueño ejerce sobre el rendimiento físico, cognitivo y académico de los 28 deportistas de la selección superior del Colegio Internacional CEBI de Ambato, durante el año lectivo 2025-2026. Los resultados confirman que la falta de sueño constituye un problema real, extendido y de consecuencias verificables en el contexto institucional analizado.
+En primer lugar, el 86 % de los deportistas encuestados no alcanza las horas mínimas de sueño recomendadas para su grupo etario y nivel de actividad física, cifra que supera los niveles de privación reportados en estudios latinoamericanos de referencia. El hecho de que el 96 % reconozca que su descanso es insuficiente refuerza la validez de estos datos.
+En segundo lugar, el uso de dispositivos electrónicos antes de dormir fue identificado como el principal factor externo que compromete la calidad del sueño, afectando al 86 % de la muestra. A este factor se suma la ansiedad precompetitiva, que lleva al 75 % de los deportistas a reducir sus horas de descanso precisamente antes de competir. La combinación de ambos factores crea un ciclo de deterioro progresivo que la institución no ha abordado formalmente.
+En tercer lugar, las consecuencias físicas son contundentes: el 82 % experimenta fatiga recurrente durante los entrenamientos, y el 64 % reporta lesiones que atribuye al cansancio acumulado. Si bien estos datos son de autorreporte, son coherentes con la evidencia científica que documenta la relación entre privación de sueño, deterioro del rendimiento físico e incremento del riesgo de lesiones (Kong et al., 2025; Taylor et al., 2022).
+En cuarto lugar, el 82 % reconoce que la falta de sueño afecta su concentración durante los entrenamientos y competencias. En los deportes colectivos practicados en el CEBI, esta dimensión cognitiva es determinante, pues incide directamente en la capacidad de procesar información con rapidez y tomar decisiones bajo presión (Simpson et al., 2017).
+Finalmente, el hallazgo más relevante desde la perspectiva educativa es la contradicción entre el conocimiento declarado —el 82 % reconoce la importancia del sueño— y los hábitos reales de descanso. Esta brecha refleja la ausencia de un entorno institucional que oriente y acompañe la adopción de hábitos saludables. La principal deuda pendiente del CEBI con sus estudiantes-deportistas es fundamentalmente preventiva: garantizar las condiciones de descanso que les permitan desarrollar su potencial de manera integral, sostenida y segura.
+RECOMENDACIONES
+A partir de los hallazgos de esta investigación, se formulan las siguientes recomendaciones orientadas a los distintos actores de la comunidad educativa del Colegio Internacional CEBI:
+En primer lugar, se recomienda al Departamento de Consejería Estudiantil implementar un programa institucional formal de educación en higiene del sueño, dirigido específicamente a los deportistas de la selección superior. Este programa debe contemplar talleres informativos sobre los beneficios fisiológicos del descanso adecuado, la relación entre el sueño y el rendimiento deportivo y académico, y estrategias prácticas para estructurar una rutina nocturna saludable.
+En segundo lugar, dado que el uso de dispositivos electrónicos antes de dormir fue el principal factor identificado, se recomienda establecer acuerdos de desconexión tecnológica nocturna que involucren tanto a los estudiantes como a sus familias. La desconexión debería producirse entre 60 y 90 minutos antes del horario habitual de sueño.
+En tercer lugar, se recomienda a los entrenadores y la coordinación deportiva revisar y ajustar los horarios de las sesiones de entrenamiento, de modo que estas concluyan con suficiente anticipación para que los deportistas alcancen las horas de sueño recomendadas. Asimismo, se sugiere incorporar el monitoreo del descanso como variable explícita dentro de la planificación deportiva, ajustando las cargas de trabajo en función del estado de recuperación real de cada atleta (Taylor et al., 2022).
+En cuarto lugar, para los deportistas que no alcancen las horas de sueño nocturno recomendadas, se sugiere incorporar la siesta breve de entre 20 y 30 minutos a media tarde como estrategia complementaria de recuperación, mejorando el rendimiento en velocidad, el estado de alerta y el desempeño cognitivo sin interferir con el sueño nocturno (Mata-Ordóñez et al., 2018).
+Finalmente, se recomienda la implementación de un sistema periódico de seguimiento de los hábitos de sueño mediante encuestas breves aplicadas al inicio, a la mitad y al final del año lectivo, para detectar oportunamente situaciones de privación crónica y evaluar el impacto de las intervenciones implementadas.
+REFERENCIAS
+Altum Fit Academy. (2023). Sueño y rendimiento deportivo. https://www.altumfitacademy.com/blog/sueno-y-rendimiento-deportivo
+Kong, Y., Yu, B., Guan, G., Wang, Y., y He, H. (2025). Efectos de la privación del sueño en el rendimiento deportivo y la percepción del esfuerzo en atletas y no atletas: revisión sistemática y metaanálisis. Frontiers in Physiology. https://doi.org/10.3389/fphys.2025.1544286
+Mata-Ordóñez, F., Carrera Bastos, P., Domínguez, R., y Sánchez-Oliver, A. J. (2018). Importancia del sueño en el rendimiento y la salud del deportista. Revista de Educación Motriz, (11). https://doi.org/10.33776/remo.v0i11.3437
+Ramos, C. (2020). Los alcances de una investigación. CienciAmérica, 9(3), 1-6.
+Rivera Cisneros, A. E., Sánchez González, J. M., Morán Moguel, M. C., Medina Sánchez, P. J., y Portillo Gallo, J. H. (2024). Trastornos del sueño en deportistas, factores y consecuencias asociados. Emergentes – Revista Científica, 4(4), 411-426. https://doi.org/10.60112/erc.v4i4.286
+Sierra, J. C., Jiménez-Navarro, C., y Martín-Ortiz, J. D. (2002). Calidad del sueño en estudiantes universitarios: importancia de la higiene del sueño. Salud Mental, 25(6), 35-43.
+Simpson, N. S., Gibbs, E. L., y Matheson, G. O. (2017). Optimizing sleep to maximize performance: implications and recommendations for elite athletes. Scandinavian Journal of Medicine & Science in Sports, 27(3), 266-274. https://doi.org/10.1111/sms.12703
+Taylor, L., Chrismas, B. C. R., Dascombe, B., Chamari, K., y Fowler, P. M. (2022). The importance of monitoring sleep within adolescent athletes: Athletic, academic, and health considerations. Frontiers in Physiology, 7, 101. https://doi.org/10.3389/fphys.2016.00101
+Tintorer Silva, T., y Toledo Vidal, R. (2024). El sueño y su impacto en la salud y el rendimiento deportivo. Centro Provincial de Medicina del Deporte de Cuba.
+Vargas, P. C., y Jiménez, J. M. (2021). Perfil del patrón de sueño en deportistas universitarios. Cuerpo, Cultura y Movimiento, 11(1), 70-83. https://doi.org/10.15332/2422474X.6469
+ANEXO
+Anexo 1. Instrumento de recolección de datos
+Cuestionario: Hábitos de sueño y rendimiento deportivo en los deportistas de la selección superior del Colegio Internacional CEBI
+Instrucciones: Responda con honestidad las siguientes preguntas marcando la opción que mejor describa su situación habitual. La encuesta es anónima y sus respuestas serán utilizadas con fines exclusivamente académicos.
+1. ¿Cuántas horas duerme en promedio cada noche?
+a) Menos de 5 horas
+b) Entre 5 y 6 horas
+c) Entre 7 y 8 horas
+d) Más de 8 horas
+2. ¿Considera que su descanso nocturno es suficiente para rendir adecuadamente en sus entrenamientos y competencias?
+a) Sí
+b) No
+c) A veces
+3. ¿Con qué frecuencia se siente cansado o fatigado durante los entrenamientos?
+a) Nunca
+b) Rara vez
+c) A veces
+d) Siempre
+4. ¿Ha notado que la falta de sueño afecta su rendimiento físico (resistencia, fuerza, velocidad)?
+a) Sí
+b) No
+c) No estoy seguro/a
+5. ¿La falta de sueño influye en su concentración durante los entrenamientos o competencias?
+a) Sí, mucho
+b) Sí, un poco
+c) No influye
+6. ¿Con qué frecuencia duerme menos de lo recomendado antes de una competencia?
+a) Nunca
+b) Rara vez
+c) A veces
+d) Siempre
+7. ¿Ha sufrido lesiones que considere relacionadas con el cansancio o la falta de descanso?
+a) Sí
+b) No
+8. ¿Utiliza el celular, computadora o televisión antes de dormir?
+a) Siempre
+b) A veces
+c) Nunca
+9. ¿Considera que mejorar sus hábitos de sueño aumentaría su rendimiento deportivo?
+a) Sí
+b) No
+c) Tal vez
+10. ¿Qué tan importante cree que es el sueño para su rendimiento como deportista?
+a) Muy importante
+b) Importante
+c) Poco importante
+d) Nada importante
